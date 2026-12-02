@@ -1,0 +1,5 @@
+,metric,value
+0,rows_after_duplicate_removal,1172
+1,malformed_primary_type_rows,5
+2,unassigned_generation_rows,0
+3,missing_total_values,0
