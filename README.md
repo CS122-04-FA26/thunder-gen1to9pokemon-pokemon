@@ -18,3 +18,10 @@ Dependencies:
 
     Install with:
         pip install pandas openpyxl matplotlib seaborn jupyter
+
+## Installation
+
+Install the required packages:
+
+```bash
+python -m pip install -r requirements.txt
